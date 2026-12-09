@@ -5,11 +5,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=3000&pause=1500&color=FFFFFF&center=true&vCenter=true&width=500&lines=%3E+Hello%2C+Friend." alt="Hello, Friend.">
 
-# Mohammad Reza
-
-**Control is an illusion**
-
-<br>
 
 <p>
   <a href="https://github.com/Mamad-GZ">
