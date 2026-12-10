@@ -1,4 +1,3 @@
-
 <div align="center">
 
 ![Animated Divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
@@ -7,9 +6,6 @@
 
 
 <p>
-  <a href="https://github.com/Mamad-GZ">
-    <img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
   <a href="https://t.me/mamadgz">
     <img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
@@ -145,9 +141,6 @@ Its focus includes:
 
 <p>Feel free to reach out for collaborations, projects, or just a conversation.</p>
 
-<a href="https://github.com/Mamad-GZ">
-  <img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 <a href="https://t.me/mamadgz">
   <img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" />
 </a>
@@ -156,7 +149,6 @@ Its focus includes:
 </a>
 
 <br><br>
-
 ![Animated Divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
 
 </div>
